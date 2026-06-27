@@ -1,3 +1,3 @@
 ::SCE <- {
-	MinimumFatigueRecoveryRate = 10
+	MinimumFatigueRecoveryRate = 15
 }
