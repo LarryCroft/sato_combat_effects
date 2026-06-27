@@ -43,6 +43,7 @@ exertion <- inherit("scripts/skills/skill", {
 	}
 
 	function setCount(_c) {
+		m.Count = 0;
 		m.Count = Math.min(0, _c);
 	}
 
