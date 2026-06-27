@@ -51,6 +51,10 @@ exertion <- inherit("scripts/skills/skill", {
 	}
 
 	function onTurnEnd() {
+
+		// No exertion.
+		return;
+		
 		local actor = getContainer().getActor();
 		local availableFatigue = actor.getFatigueMax() - actor.getFatigue();
 
